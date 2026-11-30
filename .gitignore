@@ -1,0 +1,11 @@
+
+!.env.example
+*.log
+.DS_Store
+.env
+.env*
+build/
+coverage/
+data/
+dist/
+node_modules/

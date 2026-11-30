@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA",
+  "description": "NEXORA — Learn Together. Grow Together. A shared digital education platform combining cybersecurity awareness, student productivity, structured learning tools, and real-time multiplayer challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

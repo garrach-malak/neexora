@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: nexora
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: node server.ts
+    healthCheckPath: /api/auth/session
+    envVars:
+      - key: NODE_VERSION
+        value: 22.23.5
+      - key: NODE_ENV
+        value: production
